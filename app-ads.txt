@@ -1,0 +1,3 @@
+# Umieść ten plik w katalogu głównym swojej strony deweloperskiej (np. https://twojanazwa.github.io/app-ads.txt)
+# i podaj tę stronę w Google Play Console oraz App Store Connect.
+google.com, pub-3985691857455910, DIRECT, f08c47fec0942fa0
